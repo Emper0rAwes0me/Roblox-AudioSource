@@ -1,5 +1,7 @@
 # Roblox-AudioSource
 Use the new Roblox Audio API to create audio sources to play sounds from, as well as the ability to modify the output stream. <br />
+Grab it from the Roblox Creator Store, or download the .lua file and copy it to your game.<br />
+https://github.com/Emper0rAwes0me/Roblox-AudioSource/tree/main
 
 # Setup an Audio Source
 ```lua
