@@ -72,7 +72,7 @@ Takes one required argument: <br />
 - `shouldLoop: boolean` - The value to set the Looping property to.
 
 ## audioSource:GetSpectrumData()
-Returns the Audio's Spectrum Analyzer data.
+Returns the Audio's Spectrum Analyzer data. Returns nothing if called on the server.
 
 ## audioSource:SetMidRange(lower: number, upper: number)
 Set the Audio Equalizer's `MidRange` property. Argument `lower` must be smaller then `upper`.  <br />
